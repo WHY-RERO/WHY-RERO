@@ -1,10 +1,12 @@
 <div align="center">
 
-# Merhaba, ben RERO 👋
+# Hi, I'm RERO 👋
 
-### Yazılım Geliştirici · Yapay Zekâ & Siber Güvenlik Meraklısı
+### Software Developer · AI & Cybersecurity
 
-📍 Diyarbakır, Türkiye
+Building AI assistants, multi-agent systems and secure remote-access tools.
+
+📍 Diyarbakır, Türkiye · 🌍 Open to global collaboration
 
 [![Web](https://img.shields.io/badge/why--reronuzzz.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://why-reronuzzz.com)
 [![GitHub](https://img.shields.io/badge/WHY--RERO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WHY-RERO)
@@ -13,27 +15,28 @@
 
 ---
 
-### 🚀 Öne Çıkan Projeler
+### 🚀 Featured Projects
 
-| Proje | Açıklama | Teknolojiler |
+| Project | Description | Stack |
 |---|---|---|
-| 🎙️ [**LİZ**](https://github.com/WHY-RERO/liz-assistant) | Gemini Live ile gerçek zamanlı Türkçe konuşan, bilgisayarı sesle kontrol eden kişisel asistan | Python · Gemini · WPF · Three.js |
-| 🔐 [**AISEC**](https://github.com/WHY-RERO/aisec) | Android'den Windows'a uçtan uca şifreli uzak bağlantı | .NET 10 · Kotlin · WebRTC |
-| 🧠 [**NEUROGROWTH**](https://github.com/WHY-RERO/neurogrowth) | Connectome esintili yapay beyin ve çoklu ajanla Instagram büyüme sistemi | Python · FastAPI · Gemini |
-| 🤖 [**Web Ajans Ajanları**](https://github.com/WHY-RERO/web-ajans-agents) | Yerel işletmeleri bulan, doğrulayan ve teklif hazırlayan çok ajanlı CRM | Node.js · SQLite · Ollama |
-| 📚 [**Dimer Dataset**](https://github.com/WHY-RERO/dimer-dataset) | 30 bin örneklik Türkçe kurumsal soru–cevap ince ayar veri seti | JSONL · 🤗 datasets |
+| 🎙️ [**LİZ**](https://github.com/WHY-RERO/liz-assistant) | Real-time voice assistant powered by Gemini Live that controls your PC by voice | Python · Gemini · WPF · Three.js |
+| 🔐 [**AISEC**](https://github.com/WHY-RERO/aisec) | End-to-end encrypted remote access from Android to Windows | .NET 10 · Kotlin · WebRTC |
+| 🧠 [**NEUROGROWTH**](https://github.com/WHY-RERO/neurogrowth) | Connectome-inspired artificial brain with multi-agent Instagram growth | Python · FastAPI · Gemini |
+| 🤖 [**Web Agency Agents**](https://github.com/WHY-RERO/web-ajans-agents) | Multi-agent CRM that finds, verifies and pitches local businesses | Node.js · SQLite · Ollama |
+| 👁️ [**EYECORE V2**](https://github.com/WHY-RERO/EYECORE_V2) | Real-time AI driver safety and risk analysis | AI · Computer Vision |
+| 📚 [**Dimer Dataset**](https://github.com/WHY-RERO/dimer-dataset) | 30K+ example Turkish corporate Q&A fine-tuning dataset | JSONL · 🤗 datasets |
 
-### 🌐 Web Projeleri
+### 🌐 Web Projects
 
-| Proje | Açıklama |
+| Project | Description |
 |---|---|
-| 🏗️ [**Platform 48**](https://github.com/WHY-RERO/platform48-web) | Three.js 3B araç modelleriyle platform kiralama sitesi |
-| 🏨 [**Maya Süit**](https://github.com/WHY-RERO/maya-suit-web) | Karaman'da butik otel tanıtım ve rezervasyon sitesi |
-| 🛡️ [**AISEC Web**](https://github.com/WHY-RERO/aisec-web) | AISEC uygulamasının tanıtım sayfası |
+| 🏗️ [**Platform 48**](https://github.com/WHY-RERO/platform48-web) | Lift rental website with real-time Three.js 3D vehicle models |
+| 🏨 [**Maya Suit**](https://github.com/WHY-RERO/maya-suit-web) | Boutique hotel showcase and booking website |
+| 🛡️ [**AISEC Web**](https://github.com/WHY-RERO/aisec-web) | Landing page for the AISEC app |
 
 ---
 
-### 🛠️ Teknolojiler
+### 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -53,7 +56,7 @@
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=WHY-RERO&show_icons=true&theme=tokyonight&hide_border=true&locale=tr)](https://github.com/WHY-RERO)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=WHY-RERO&layout=compact&theme=tokyonight&hide_border=true&locale=tr)](https://github.com/WHY-RERO)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=WHY-RERO&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/WHY-RERO)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=WHY-RERO&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/WHY-RERO)
 
 </div>
