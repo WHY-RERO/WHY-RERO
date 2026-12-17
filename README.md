@@ -19,7 +19,7 @@ Building AI assistants, multi-agent systems and secure remote-access tools.
 
 | Project | Description | Stack |
 |---|---|---|
-| 🎙️ [**LİZ**](https://github.com/WHY-RERO/liz-assistant) | Real-time voice assistant powered by Gemini Live that controls your PC by voice | Python · Gemini · WPF · Three.js |
+| 🎙️ [**LİZ**](https://github.com/WHY-RERO/liz-assistant) | Real-time voice assistant that controls your PC by voice | Python · WPF · Three.js |
 | 🔐 [**AISEC**](https://github.com/WHY-RERO/aisec) | End-to-end encrypted remote access from Android to Windows | .NET 10 · Kotlin · WebRTC |
 | 🧠 [**NEUROGROWTH**](https://github.com/WHY-RERO/neurogrowth) | Connectome-inspired artificial brain with multi-agent Instagram growth | Python · FastAPI · Gemini |
 | 🤖 [**Web Agency Agents**](https://github.com/WHY-RERO/web-ajans-agents) | Multi-agent CRM that finds, verifies and pitches local businesses | Node.js · SQLite · Ollama |
